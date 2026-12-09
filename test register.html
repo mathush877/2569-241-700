@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up to Avis Thailand - ตัวอย่างฟอร์ม HTML</title>
+</head>
+
+<body>
+    <h1>Sign up to Avis Thailand</h1>
+    <p>Sign up to Avis Thailand Member for free and enjoy the discount!</p>
+    <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Personal Details</legend>
+            <p>
+                <label for="first_name">First Name *</label><br>
+                <input type="text" id="first_name" name="first_name" placeholder="ชื่อ / First Name *" required="">
+            </p>
+            <p>
+                <label for="last_name">Last name*</label><br>
+                <input type="text" id="last_name" name="last_name" placeholder="นามสกุล / Last Name *" required="">
+            </p>
+            <p>
+                <label for="email">อีเมล / Email</label><br>
+                <input type="email" id="email" name="email" placeholder="Email : avis@avisthailand.com*" required=""
+                    autocomplete="email">
+            </p>
+            <p>
+                <label for="phone">หมายเลขโทรศัพท์มือถือ / Mobile Number*</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="0999999999" pattern="0[0-9]{9}"
+                    title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+            </p>
+            <p>
+                <label for="username">รหัสผู้ใช้ / Username *</label><br>
+                <input type="text" id="username" name="username" placeholder="Your Email : avis@avisthailand.com"
+                    required="" autocomplete="username"><br>
+                <small>อีเมล / your email</small>
+            </p>
+            <p>
+                <label for="password">รหัสผ่าน / Password *</label><br>
+                <input type="password" id="password" name="password" required="" minlength="6"
+                    autocomplete="new-password"><br>
+                <small>ต้องมีอย่างน้อย 6 ตัว / minimum of six characters</small>
+            </p>
+            <p>
+                <label for="confirm_password">ยืนยันรหัสผ่าน / Re-enter password*</label><br>
+                <input type="password" id="confirm_password" name="confirm_password" required="" minlength="6"
+                    autocomplete="new-password">
+            </p>
+            <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div>
+            <p>
+                <input type="checkbox" id="terms" name="terms" required="">
+                <label for="terms">ฉันยอมรับข้อตกลงและเงื่อนไขสมาชิกเอวิสไทยแลนด์ /
+                    I accept the Avis Thailand Member Terms and Conditions</label>
+            </p>
+        </fieldset>
+        <p>
+            <button type="submit">SIGN UP</button>
+        </p>
+    </form>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</body>
+
+</html>
